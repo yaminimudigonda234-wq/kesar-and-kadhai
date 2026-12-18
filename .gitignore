@@ -1,0 +1,11 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vercel local cache
+.vercel
+
+# Editor directories
+.vscode/
+.idea/
