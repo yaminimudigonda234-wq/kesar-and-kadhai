@@ -143,6 +143,7 @@
     }
 
     if (list.length === 0) {
+      grid.classList.remove("card-grid--editorial", "card-grid--two");
       grid.innerHTML = `
         <div class="empty-state">
           <p class="eyebrow">Nothing in this chapter yet</p>
@@ -158,6 +159,9 @@
       });
       return;
     }
+
+    grid.classList.toggle("card-grid--editorial", list.length === 10);
+    grid.classList.toggle("card-grid--two", list.length === 2);
 
     grid.innerHTML = list.map((entry) => {
       const saved = isSaved(entry.id);

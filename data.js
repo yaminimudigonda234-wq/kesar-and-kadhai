@@ -257,6 +257,179 @@ window.JOURNAL_ENTRIES = [
       "Finish dishes with garam masala or freshly crushed green cardamom during the final two minutes of cooking so their floral top notes stay vibrant."
     ],
     chefNote: "Think in two waves: foundational spices go in early to build savory depth, while floral spices arrive at the very end as perfume."
+  },
+  {
+    id: "gulab-jamun",
+    type: "recipe",
+    season: "Festive",
+    region: "Northern India & Rajasthan",
+    category: "Heritage Sweets",
+    title: "Cardamom & Rosewater Gulab Jamun",
+    excerpt: "Tender milk-solid dumplings rolled by hand, fried slowly until burnished mahogany, then steeped warm in saffron, green cardamom, and rose syrup.",
+    author: "Ananya Verma",
+    readTime: "6 min read",
+    prepTime: "20 mins",
+    cookTime: "25 mins",
+    baseServings: 6,
+    difficulty: "Moderate",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Gulab_Jamun.jpg?width=1200",
+    imageAlt: "Warm glossy amber gulab jamun in a fluted ceramic bowl garnished with crushed green pistachios and dried pink rose petals.",
+    intro: [
+      "No celebratory table feels truly sealed until a warm bowl of gulab jamun lands quietly beside the brass spoons. When made gently from khoya (or rich milk powder) with barely a whisper of flour, each dumpling swells inside the syrup into a cloud so tender it yields to the side of a spoon.",
+      "The secret to velvety, crack-free centers is patience at the skillet: keep the ghee low enough that the spheres rise languidly and deepen evenly from honey-gold to warm chestnut over seven unhurried minutes."
+    ],
+    pullQuote: "Drop the dumplings into warm—never boiling—syrup so they drink slowly without losing their delicate round shape.",
+    ingredients: [
+      { qty: 1, unit: "cup", item: "full-fat milk powder (or crumbled fresh khoya)" },
+      { qty: 0.25, unit: "cup", item: "all-purpose flour (maida)" },
+      { qty: 0.25, unit: "tsp", item: "baking soda" },
+      { qty: 2, unit: "tbsp", item: "melted ghee, cooled" },
+      { qty: 0.3, unit: "cup", item: "warm whole milk, added gradually" },
+      { qty: 1.5, unit: "cups", item: "unrefined cane sugar" },
+      { qty: 1.5, unit: "cups", item: "filtered water" },
+      { qty: 5, unit: "pods", item: "green cardamom, lightly cracked" },
+      { qty: 0.25, unit: "tsp", item: "saffron strands" },
+      { qty: 1, unit: "tsp", item: "food-grade rosewater" },
+      { qty: 2, unit: "tbsp", item: "pistachios, finely slivered" }
+    ],
+    steps: [
+      "Prepare the syrup first: simmer sugar, water, cracked green cardamom pods, and saffron threads in a wide saucepan for 8 minutes until lightly glossy and sticky between your fingertips (just shy of one-string consistency). Remove from heat and stir in rosewater.",
+      "In a wide bowl, whisk together milk powder, flour, and baking soda. Rub in the melted ghee with your fingertips until the mixture resembles damp sand.",
+      "Stream in the warm milk a tablespoon at a time, bringing the mixture gently together into a soft, pliable, slightly tacky dough. Do not knead vigorously. Rest covered for 10 minutes.",
+      "Rub a drop of ghee onto your palms and roll small portions into smooth, completely crack-free spheres about the size of a walnut.",
+      "Heat ghee or neutral oil in a deep kadhai over low-medium heat. Test with a tiny pinch of dough—it should rise gently after a few seconds. Slide the spheres in batches and swirl the oil continuously until deeply golden mahogany, 7 to 9 minutes.",
+      "Drain briefly, then lower the warm jamuns directly into the warm cardamom-rose syrup. Rest at least 1 hour so they double in sheen and absorb the perfume. Garnish with crushed pistachios and dried rose petals before serving warm."
+    ],
+    chefNote: "If your dough feels dry and shows hairline cracks when rolled, fold in one extra teaspoon of warm milk before shaping the rest of the batch."
+  },
+  {
+    id: "chole-bhature",
+    type: "recipe",
+    season: "Festive",
+    region: "Punjab & Old Delhi",
+    category: "Weekend Feast",
+    title: "Old Delhi Chole & Puffy Bhature",
+    excerpt: "Dark tea-steeped Punjabi chickpeas simmered with roasted anardana, black cardamom, and charred ginger beside blistered cloud-light flatbreads.",
+    author: "Harpreet Kaur Gill",
+    readTime: "8 min read",
+    prepTime: "30 mins (+ soak)",
+    cookTime: "45 mins",
+    baseServings: 4,
+    difficulty: "Moderate",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Chola_bhatura.jpg?width=1200",
+    imageAlt: "Rich dark spiced Punjabi chole in a hammered copper bowl garnished with ginger juliennes beside golden puffy bhatura and pickled red onions.",
+    intro: [
+      "Sunday mornings in Old Delhi belong to the intoxicating scent of roasted pomegranate seeds, black cardamom, and sizzling dough puffing instantly into golden domes. True Amritsari and Delhi-style chole draws its unmistakable dark amber depth not from heavy cream, but from whole black tea leaves steeped gently alongside the chickpeas.",
+      "Finished with tangy amchoor, crisp ginger juliennes, and a bright squeeze of lime, it is the boldest, most generous weekend plate in the northern repertoire."
+    ],
+    pullQuote: "The chickpeas should surrender softly to the spoon while staying whole—rich, glossy, and dark as monsoon teak.",
+    ingredients: [
+      { qty: 1.5, unit: "cups", item: "dried Kabuli chickpeas, soaked overnight" },
+      { qty: 2, unit: "bags", item: "strong black tea (or 1 tbsp loose tea tied in muslin)" },
+      { qty: 2, unit: "whole", item: "black cardamom pods (badi elaichi)" },
+      { qty: 1, unit: "stick", item: "cinnamon bark" },
+      { qty: 2, unit: "large", item: "red onions, finely minced" },
+      { qty: 2, unit: "medium", item: "ripe tomatoes, pureed" },
+      { qty: 1.5, unit: "tbsp", item: "ginger-garlic paste" },
+      { qty: 2, unit: "tsp", item: "roasted coriander powder" },
+      { qty: 1.5, unit: "tsp", item: "dried mango powder (amchoor)" },
+      { qty: 1, unit: "tsp", item: "crushed dried pomegranate seeds (anardana)" },
+      { qty: 1, unit: "tsp", item: "Kashmiri red chili powder" },
+      { qty: 2, unit: "cups", item: "all-purpose flour (for bhature dough)" },
+      { qty: 0.5, unit: "cup", item: "plain yogurt, at room temperature (for bhature)" },
+      { qty: 2, unit: "tbsp", item: "fine semolina (sooji), for crispness" }
+    ],
+    steps: [
+      "Simmer the soaked drained chickpeas with the black tea muslin bundle, black cardamom, cinnamon stick, bay leaf, and salt until tender enough to mash easily between two fingers (about 40 minutes in a heavy pot, or 18 minutes in a pressure cooker). Discard the tea bundle and keep the dark cooking liquor.",
+      "Heat 3 tablespoons ghee or oil in a wide kadhai. Sauté minced red onions over medium heat until deep caramel brown—this is where true chole sweetness begins.",
+      "Stir in ginger-garlic paste and cook until aromatic, then add tomato puree, coriander powder, Kashmiri chili, and crushed anardana. Cook down until the masala thickens and glossy oil separates at the edges.",
+      "Tip in the cooked chickpeas along with 1½ cups of their dark cooking liquid. Mash a small handful against the wall of the pot to naturally thicken the gravy, stir in amchoor, and simmer gently for 15 minutes.",
+      "For bhature: whisk flour, semolina, ½ teaspoon salt, and a pinch of baking powder; mix in yogurt and warm water to form a silky rested dough. Roll into ovals and slide into shimmering hot oil—press gently with a slotted spoon until they balloon golden and blistered.",
+      "Garnish the hot chole with crisp ginger juliennes, slit green chilies, and fresh cilantro. Serve immediately with puffy bhature, pickled pink onions, and lime wedges."
+    ],
+    chefNote: "Adding two tablespoons of fine semolina (sooji) to the bhatura dough keeps the puffed domes delightfully crisp on the outside instead of collapsing as they cool."
+  },
+  {
+    id: "pani-puri",
+    type: "story",
+    season: "Monsoon",
+    region: "Pan-Indian Street Food",
+    category: "Street Stories",
+    title: "Pani Puri & the Crisp Architecture of Joy",
+    excerpt: "An affectionate ode to India's most theatrical street bite: paper-thin puffed puris filled with spiced potato and flooded with icy mint-cilantro water.",
+    author: "Arjun Deshmukh",
+    readTime: "6 min read",
+    prepTime: "25 mins",
+    cookTime: "10 mins",
+    baseServings: 4,
+    difficulty: "Easy",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Golgappa_Pani_Puri_India.jpg?width=1200",
+    imageAlt: "Crisp golden hollow pani puris arranged on a brass platter beside small clay bowls of emerald mint-cilantro pani and sweet tamarind chutney.",
+    intro: [
+      "Whether you call it golgappa in Delhi, phuchka in Kolkata, or pani puri along the Arabian Sea, the choreography is universal: a thumb snaps open a hollow golden shell, a spoonful of warm spiced potato slips inside, the puri dips beneath emerald chilled water, and for three glorious seconds nobody says a word.",
+      "Hosting a DIY pani puri evening at home is the easiest way to recreate street-corner joy on your own dining table. Chill the mint-tamarind water for at least two hours before guests arrive so the black salt (kala namak), roasted cumin, and crushed ginger sing cleanly against the crunch."
+    ],
+    pullQuote: "The rule is simple: once the mint water hits the shell, you have four seconds before crunch becomes memory.",
+    ingredients: [
+      { qty: 1, unit: "cup", item: "packed fresh mint leaves" },
+      { qty: 1.5, unit: "cups", item: "fresh cilantro leaves and tender stems" },
+      { qty: 2, unit: "small", item: "green chilies, stemmed" },
+      { qty: 1, unit: "inch", item: "fresh ginger, peeled" },
+      { qty: 3, unit: "tbsp", item: "tamarind paste" },
+      { qty: 1.5, unit: "tsp", item: "black salt (kala namak)" },
+      { qty: 1.5, unit: "tsp", item: "freshly roasted ground cumin" },
+      { qty: 1, unit: "tbsp", item: "fresh lime juice" },
+      { qty: 3, unit: "cups", item: "chilled filtered water" },
+      { qty: 0.5, unit: "cup", item: "crispy salted boondi pearls" },
+      { qty: 3, unit: "medium", item: "boiled potatoes, diced and tossed with chaat masala" },
+      { qty: 24, unit: "whole", item: "hollow crispy semolina puris" }
+    ],
+    steps: [
+      "Blend mint leaves, cilantro, green chilies, ginger, and half a cup of chilled water until vividly emerald and completely smooth.",
+      "Strain the herb puree through a fine sieve into a chilled pitcher, pressing gently with a spoon to extract every bright green drop.",
+      "Whisk in the remaining chilled water, tamarind paste, black salt, roasted cumin powder, regular salt to taste, and fresh lime juice. Refrigerate for at least 1 hour so flavors marry cleanly.",
+      "In a serving bowl, gently mash boiled potatoes with a pinch of chaat masala, roasted cumin, and a few cooked black chickpeas or steamed moong sprouts.",
+      "Scatter crisp boondi pearls over the icy emerald pani just before serving. Crack the top of each puri, tuck in a spoon of potato filling and a drizzle of sweet tamarind-date chutney, flood with chilled pani, and eat in one crisp bite."
+    ],
+    chefNote: "Always keep a separate small bowl of sweet tamarind-date chutney alongside the spicy green pani so every guest can dial in their own sweet-sour-fiery balance."
+  },
+  {
+    id: "saffron-mango-lassi",
+    type: "recipe",
+    season: "Summer",
+    region: "Maharashtra & Gujarat",
+    category: "Summer Coolers",
+    title: "Saffron Alphonso Mango Lassi",
+    excerpt: "Sun-ripened Alphonso mangoes blended velvet-smooth with thick chilled curd, fragrant green cardamom, and golden saffron threads.",
+    author: "Kavitha Narayanan",
+    readTime: "4 min read",
+    prepTime: "10 mins",
+    cookTime: "—",
+    baseServings: 4,
+    difficulty: "Easy",
+    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Mango_Lassi_.jpg?width=1200",
+    imageAlt: "Golden saffron mango lassi in fluted glasses garnished with saffron strands, crushed pistachios, and fresh mango cubes on bright summer linen.",
+    intro: [
+      "Every May, summer heat melts into anticipation for the first wooden crate of Alphonso mangoes from Ratnagiri and Gir. Their honeyed perfume needs very little company—just cold thick yogurt, a pinch of freshly ground green cardamom, and a whisper of saffron steeped in warm milk.",
+      "Serve it ice-cold in tall glasses after a bright afternoon meal, or crowned with slivered emerald pistachios as a cooling late-afternoon treat."
+    ],
+    pullQuote: "Skip heavy ice cubes in the blender—chill the mango pulp and yogurt overnight so every sip stays lush and creamy.",
+    ingredients: [
+      { qty: 2, unit: "cups", item: "ripe Alphonso or Ataulfo mango chunks, chilled" },
+      { qty: 1.5, unit: "cups", item: "thick whole-milk plain yogurt (dahi), chilled" },
+      { qty: 0.5, unit: "cup", item: "cold whole milk (or coconut milk)" },
+      { qty: 2, unit: "tbsp", item: "wildflower honey or cane sugar, to taste" },
+      { qty: 0.25, unit: "tsp", item: "freshly crushed green cardamom seeds" },
+      { qty: 1, unit: "pinch", item: "pure saffron threads steeped in 1 tbsp warm milk" },
+      { qty: 2, unit: "tbsp", item: "raw pistachios, finely crushed" }
+    ],
+    steps: [
+      "Steep the saffron threads in 1 tablespoon of warm milk for 10 minutes until deeply golden and fragrant.",
+      "Combine chilled mango chunks, thick yogurt, cold milk, crushed green cardamom, half the saffron milk, and honey in a blender.",
+      "Blend on high for 45 seconds until silky, frothy, and sunlit saffron-gold. Taste and adjust sweetness depending on the ripeness of your mangoes.",
+      "Pour into chilled fluted glasses or small brass tumblers. Swirl the remaining saffron milk over the top and finish with a light snowfall of crushed green pistachios. Serve immediately."
+    ],
+    chefNote: "If your mangoes are naturally sweet and fragrant, a tiny pinch of sea salt brightens the tropical richness even more than extra sugar."
   }
 ];
 
