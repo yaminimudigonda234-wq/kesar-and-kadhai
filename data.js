@@ -15,7 +15,7 @@ window.JOURNAL_ENTRIES = [
     cookTime: "45 mins",
     baseServings: 4,
     difficulty: "Easy",
-    image: "assets/images/hero-feast.jpg",
+    image: "hero-feast.jpg",
     imageAlt: "Golden dal tadka in a hammered brass bowl surrounded by saffron pulao, charred garlic naan, green chutney, and pickled shallots.",
     intro: [
       "Across four generations and three cities, one quiet ritual anchors the weekend table: yellow lentils coaxed gently over a low flame until velvety, then woken with a sizzling spoonful of ghee, charred garlic, and Kashmiri chili.",
@@ -62,7 +62,7 @@ window.JOURNAL_ENTRIES = [
     cookTime: "20 mins",
     baseServings: 4,
     difficulty: "Easy",
-    image: "assets/images/monsoon-chai-pakora.jpg",
+    image: "monsoon-chai-pakora.jpg",
     imageAlt: "Steaming masala chai in handmade terracotta kulhad cups beside crispy golden onion pakoras on a stoneware plate.",
     intro: [
       "There is a precise fragrance that precedes the Indian monsoon: dry red earth exhaling steam, followed three minutes later by the crackle of cumin and ajwain hitting hot oil. Nowhere is the link between weather and kitchen instinct more immediate than a plate of onion bhajias passed beside a terracotta cup of spiced tea.",
@@ -102,7 +102,7 @@ window.JOURNAL_ENTRIES = [
     cookTime: "55 mins",
     baseServings: 6,
     difficulty: "Project",
-    image: "assets/images/hyderabadi-biryani.jpg",
+    image: "hyderabadi-biryani.jpg",
     imageAlt: "Fragrant Hyderabadi dum biryani in a matte black clay handi pot topped with caramelized onions, mint leaves, and saffron rice.",
     intro: [
       "True Hyderabadi biryani is an exercise in fragrance and restraint. Every grain of aged basmati must stay distinct, perfumed by saffron, mint, fried shallots, and rosewater rather than drowned in spice paste.",
@@ -147,7 +147,7 @@ window.JOURNAL_ENTRIES = [
     cookTime: "60 mins",
     baseServings: 4,
     difficulty: "Moderate",
-    image: "assets/images/sarson-saag-roti.jpg",
+    image: "sarson-saag-roti.jpg",
     imageAlt: "Rustic Punjabi sarson da saag topped with white butter in a terracotta bowl beside golden charred makki di roti flatbreads.",
     intro: [
       "Winter arrives in Punjab the morning bundles of dewy mustard greens appear stacked tall on bicycle carts. Sarson da saag is slow food in its purest seasonal sense: coarse greens softened down into a deep emerald purée with nothing more than ginger, green chilies, garlic, and a dusting of golden maize flour.",
@@ -190,7 +190,7 @@ window.JOURNAL_ENTRIES = [
     cookTime: "25 mins",
     baseServings: 4,
     difficulty: "Moderate",
-    image: "assets/images/masala-dosa.jpg",
+    image: "masala-dosa.jpg",
     imageAlt: "Crisp golden masala dosa folded on a green banana leaf beside coconut chutney, tomato chutney, and steaming sambar.",
     intro: [
       "There are few morning sounds more cheering than the brief hiss of fermented rice batter swirling across a well-seasoned cast-iron tawa. Left overnight in a warm kitchen corner, simple rice and black gram awaken into something tangy, airy, and endlessly crisp.",
@@ -232,7 +232,7 @@ window.JOURNAL_ENTRIES = [
     cookTime: "—",
     baseServings: 4,
     difficulty: "Reference",
-    image: "assets/images/whole-spices-flatlay.jpg",
+    image: "whole-spices-flatlay.jpg",
     imageAlt: "Overhead flatlay of whole South Asian spices in vintage brass bowls on warm beige limestone.",
     intro: [
       "Open the round stainless steel lid of almost any South Asian home kitchen and you will find seven small nested cups arranged like petals around a tiny spoon. Rarely are two boxes identical. A Bengali tin carries kalonji, fennel, and Panch Phoron; a Gujarati box centers mustard seeds and fenugreek; a Kashmiri tin blushes bright crimson with whole dried chilies.",

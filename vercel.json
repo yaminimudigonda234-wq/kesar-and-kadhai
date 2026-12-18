@@ -3,7 +3,7 @@
   "trailingSlash": false,
   "headers": [
     {
-      "source": "/assets/(.*)",
+      "source": "/(.*\\.jpg)",
       "headers": [
         {
           "key": "Cache-Control",
